@@ -22,5 +22,5 @@
 - Semester 1 lab projects and building problem-solving habits
 
 ## Connect With Me
-- LinkedIn: Add your LinkedIn profile URL here
-- Email: Add your college email here
+- LinkedIn: [Khalid Hussain](https://www.linkedin.com/in/khalid-hussain-641556430)
+- Email: 2601010096@krmu.edu.in
